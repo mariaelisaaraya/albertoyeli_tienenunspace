@@ -51,4 +51,8 @@ export const confirmedSpaces: ConfirmedSpace[] = [{
   date: "2026-11-06",
   title: "AlbertoYEli — Episodio 006: Meridian desde adentro",
   description: "Episodio 006: Meridian desde adentro, con las personas y comunidades que impulsaron Meridian en Lisboa.",
+}, {
+  date: "2026-11-20",
+  title: "AlbertoYEli — Episodio 008: Comunidad y educación con Tellus Cooperative",
+  description: "Episodio 008: comunidad y educación en Stellar con Andrés Peña Mellado y Alex Hernández, de Tellus Cooperative.",
 }];
