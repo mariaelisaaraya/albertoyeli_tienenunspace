@@ -17,6 +17,14 @@ export interface EpisodeSummary {
   durationMinutes?: number;
   audioStatus: "unavailable" | "pending_export" | "available";
   transcriptStatus: "pending" | "auto" | "reviewed" | "not_applicable";
+  /** true = no es un episodio sino un aviso de semana sin Space, intercalado
+   * en la lista por fecha. Usa `title`/`summary` para el texto y estos
+   * campos extra para el resto. */
+  isNotice?: boolean;
+  icon?: string;
+  location?: string;
+  href?: string;
+  photo?: { src: string; width: number; height: number };
 }
 
 const TONES = ["bg-sky-deep", "bg-sun-soft", "bg-mint-soft", "bg-coral-soft"];
@@ -55,6 +63,7 @@ export default function EpisodesArchive({ episodes }: Props) {
     const matchesGuest = !guest || ep.guests.includes(guest);
     return matchesQuery && matchesTopic && matchesGuest;
   });
+  const episodeCount = filtered.filter((ep) => !ep.isNotice).length;
 
   return (
     <div ref={languageRoot}>
@@ -104,7 +113,7 @@ export default function EpisodesArchive({ episodes }: Props) {
       </div>
 
       <p className="mt-4 text-sm text-ink-soft" aria-live="polite">
-        {filtered.length} {filtered.length === 1 ? "episodio" : "episodios"}
+        {episodeCount} {episodeCount === 1 ? "episodio" : "episodios"}
       </p>
 
       {filtered.length === 0 ? (
@@ -124,6 +133,61 @@ export default function EpisodesArchive({ episodes }: Props) {
                   timeZone: "UTC", // fecha de calendario pura, no un instante — no convertir de zona
                 }).format(new Date(ep.date));
             const tone = TONES[index % TONES.length];
+
+            if (ep.isNotice) {
+              return (
+                <li
+                  key={ep.slug}
+                  className="flex flex-col gap-4 border-b-2 border-dashed border-ink/20 py-8 first:pt-0 last:border-none sm:flex-row sm:items-start"
+                >
+                  <span
+                    aria-hidden="true"
+                    className="shrink-0 font-display text-[3.5rem] leading-none text-ink/15 sm:w-[4.5rem]"
+                  >
+                    {ep.icon}
+                  </span>
+                  <div className="flex min-w-0 flex-1 items-start gap-4">
+                    <div className="min-w-0 flex-1">
+                      <p className="font-label text-xs font-bold uppercase tracking-widest text-coral">{formattedDate}</p>
+                      <h3 className="mt-1 font-display text-2xl leading-tight text-ink sm:text-3xl">
+                        {ep.href ? (
+                          <a href={withBase(ep.href)} className="focus-ring rounded hover:text-coral">
+                            {ep.title}
+                          </a>
+                        ) : (
+                          ep.title
+                        )}
+                      </h3>
+                      {ep.location && (
+                        <p className="mt-1 font-label text-xs font-bold uppercase tracking-widest text-ink-soft/70">
+                          📍 {ep.location}
+                        </p>
+                      )}
+                      <p className="mt-2 max-w-2xl text-ink-soft">{ep.summary}</p>
+                      {ep.href && (
+                        <a
+                          href={withBase(ep.href)}
+                          className="focus-ring mt-4 inline-flex items-center gap-1 rounded font-display text-xs text-ink hover:text-coral"
+                        >
+                          Leer la historia →
+                        </a>
+                      )}
+                    </div>
+                    {ep.photo && (
+                      <img
+                        src={withBase(ep.photo.src)}
+                        alt=""
+                        width={ep.photo.width}
+                        height={ep.photo.height}
+                        loading="lazy"
+                        decoding="async"
+                        className="h-24 w-20 shrink-0 rotate-1 rounded-xl border-2 border-ink object-cover object-top sm:h-32 sm:w-28"
+                      />
+                    )}
+                  </div>
+                </li>
+              );
+            }
 
             return (
               <li

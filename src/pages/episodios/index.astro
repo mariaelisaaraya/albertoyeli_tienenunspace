@@ -4,12 +4,11 @@ import BaseLayout from "../../layouts/BaseLayout.astro";
 import EpisodesArchive, { type EpisodeSummary } from "../../components/EpisodesArchive.tsx";
 import EmptyState from "../../components/EmptyState.astro";
 import ArchiveNotices from "../../components/ArchiveNotices.astro";
+import { notices } from "../../data/notices";
 
-const allEpisodes = (await getCollection("episodes"))
-  .filter((e) => !e.data.draft && !e.data.upcoming)
-  .sort((a, b) => b.data.date.getTime() - a.data.date.getTime());
+const allEpisodes = (await getCollection("episodes")).filter((e) => !e.data.draft && !e.data.upcoming);
 
-const summaries: EpisodeSummary[] = allEpisodes.map((e) => ({
+const episodeSummaries: EpisodeSummary[] = allEpisodes.map((e) => ({
   slug: e.id,
   number: e.data.number,
   title: e.data.title,
@@ -24,6 +23,32 @@ const summaries: EpisodeSummary[] = allEpisodes.map((e) => ({
   audioStatus: e.data.audioStatus,
   transcriptStatus: e.data.transcriptStatus,
 }));
+
+// Las semanas sin episodio (receso, viaje, encuentro sin Space) se intercalan
+// acá mismo, ordenadas junto con los episodios reales por fecha.
+const noticeSummaries: EpisodeSummary[] = notices.map((n) => ({
+  slug: `notice-${n.date}`,
+  number: 0,
+  title: n.title,
+  titleIsProvisional: false,
+  summary: n.text,
+  date: new Date(`${n.date}T00:00:00Z`).toISOString(),
+  dateIsApproximate: false,
+  dateIsUnknown: false,
+  topics: [],
+  guests: [],
+  audioStatus: "unavailable",
+  transcriptStatus: "not_applicable",
+  isNotice: true,
+  icon: n.icon,
+  location: n.location,
+  href: n.href,
+  photo: n.photo,
+}));
+
+const summaries = [...episodeSummaries, ...noticeSummaries].sort(
+  (a, b) => new Date(b.date).getTime() - new Date(a.date).getTime(),
+);
 ---
 
 <BaseLayout title="Episodios" description="Archivo completo de episodios de AlbertoYEli.">

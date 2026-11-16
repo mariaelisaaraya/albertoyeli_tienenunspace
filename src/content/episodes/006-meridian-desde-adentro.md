@@ -3,14 +3,13 @@ number: 6
 title: "Meridian desde adentro"
 titleIsProvisional: false
 date: 2026-11-06
-summary: "Este viernes charlamos con las personas y comunidades que impulsaron Meridian desde adentro: Natalia Loreto, H.E.R. DAO, CryptoDays, el3esrojo, Trustless Work y Buen Día Builders."
+summary: "Hablamos de las personas y comunidades que impulsaron Meridian desde adentro: Natalia Loreto, H.E.R. DAO, CryptoDays, el3esrojo, Trustless Work y Buen Día Builders. Este Space tampoco quedó grabado, así que dejamos el resumen de quiénes vinieron."
 topics: ["Meridian", "Stellar", "Comunidad", "Hackathons"]
 host: "Alberto"
 guests: ["Eli (co-host)", "Natalia Loreto", "H.E.R. DAO", "H.E.R. DAO Spain", "Tomketal", "el3esrojo", "Trustless Work", "Buen Día Builders"]
 audioStatus: "unavailable"
 transcriptStatus: "not_applicable"
 minimalPresentation: true
-upcoming: true
 links:
   - label: "Natalia Loreto (@soylaloreto)"
     url: "https://x.com/soylaloreto"
@@ -31,13 +30,15 @@ links:
 draft: false
 ---
 
-## De qué vamos a hablar
+## De qué hablamos
 
-Meridian 2026, la conferencia anual de Stellar, pasó por Lisboa a fines de octubre, con HackMeridian unos días antes. Desde afuera se ven el escenario, las charlas y los anuncios.
+Meridian 2026, la conferencia anual de Stellar, pasó por Lisboa a fines de octubre, con HackMeridian unos días antes: 25 y 26 de octubre, en el Warehouse ONE16 de Marvila. Trustless Work fue uno de los socios principales del hackathon, y H.E.R. DAO y CryptoDays sumaron como comunidades aliadas en el camino a Lisboa.
 
-Este viernes queremos contar la otra parte: la de las personas y comunidades que lo impulsaron desde adentro, acompañando builders, tendiendo puentes y llevando gente hasta Lisboa.
+Este viernes contamos la otra parte: la de las personas y comunidades que lo impulsaron desde adentro, acompañando builders, tendiendo puentes y llevando gente hasta Lisboa.
 
-## Quiénes vienen
+Este Space tampoco quedó grabado, así que no hay audio ni transcripción para compartir. Dejamos el resumen de quiénes vinieron y qué rol tuvo cada una.
+
+## Quiénes vinieron
 
 - **Natalia Loreto** (@soylaloreto). Venezolana, Web3 Growth Manager enfocada en comunidad y crecimiento a través de contenido. Developer en construcción y parte de SheFi s16.
 - **H.E.R. DAO** (@_herdao). Una DAO de desarrolladoras impulsada por mujeres y abierta a personas no binarias. Fue una de las comunidades aliadas de HackMeridian en el camino a Lisboa.
