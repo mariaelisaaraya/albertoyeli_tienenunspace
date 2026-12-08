@@ -7,6 +7,7 @@ summary: "¿Cómo pasás de tu primer taller a construir en Stellar? Andrés Pe�
 topics: ["Stellar", "Comunidad", "Educación", "Chile", "Web3"]
 host: "Alberto"
 guests: ["Eli (co-host)", "Andrés Peña Mellado", "Alex Hernández"]
+spaceUrl: "https://x.com/i/spaces/1zkZmMKkzApQBP"
 audioUrl: "/audio/008-tellus-cooperative.m4a"
 audioStatus: "available"
 durationMinutes: 69
