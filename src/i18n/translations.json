@@ -1091,6 +1091,110 @@
     "en": ". Costa Rican developer at Cavos and LiftOff participant. He shared what the team learned while bringing its wallet infrastructure to Stellar.",
     "pt": ". Desenvolvedor costarriquenho da Cavos e participante do LiftOff. Compartilhou o que a equipe aprendeu ao levar sua infraestrutura de carteiras para a Stellar."
   },
+  "Go y estándares en Stellar con Olvis Gil Ríos": {
+    "en": "Go and standards on Stellar with Olvis Gil Ríos",
+    "pt": "Go e padrões na Stellar com Olvis Gil Ríos"
+  },
+  "Olvis Gil Ríos cuenta cómo pasó de la economía al desarrollo en Stellar y por qué creó Stellar Go CLI. Hablamos de código abierto, mensajería financiera y lo que implica integrar un producto con bancos y otros servicios.": {
+    "en": "Olvis Gil Ríos shares how he went from economics to building on Stellar and why he created Stellar Go CLI. We discuss open source, financial messaging and what it takes to integrate a product with banks and other services.",
+    "pt": "Olvis Gil Ríos conta como passou da economia ao desenvolvimento na Stellar e por que criou o Stellar Go CLI. Falamos de código aberto, mensageria financeira e do que envolve integrar um produto com bancos e outros serviços."
+  },
+  "Código abierto": {
+    "en": "Open source",
+    "pt": "Código aberto"
+  },
+  "Estándares": {
+    "en": "Standards",
+    "pt": "Padrões"
+  },
+  "Publicar un trabajo real en Pocket le dio a Alberto una forma de probar el flujo y atraer a los primeros postulantes.": {
+    "en": "Posting a real job on Pocket gave Alberto a way to test the flow and attract the first applicants.",
+    "pt": "Publicar um trabalho real na Pocket deu a Alberto uma forma de testar o fluxo e atrair as primeiras candidaturas."
+  },
+  "Stellar Go CLI y el SDK en C++ son dos formas de acercar Stellar a equipos que ya trabajan en esos lenguajes.": {
+    "en": "Stellar Go CLI and the C++ SDK bring Stellar to teams that already work in those languages.",
+    "pt": "O Stellar Go CLI e o SDK em C++ aproximam a Stellar de equipes que já trabalham com essas linguagens."
+  },
+  "ISO 20022 aparece en la charla como un lenguaje común para intercambiar mensajes financieros.": {
+    "en": "ISO 20022 comes up as a common language for exchanging financial messages.",
+    "pt": "O ISO 20022 aparece na conversa como uma linguagem comum para trocar mensagens financeiras."
+  },
+  "Documentar cómo se prueba, publica y versiona un producto también ayuda a construir confianza con quienes lo integran.": {
+    "en": "Documenting how a product is tested, released and versioned also helps build trust with the people integrating it.",
+    "pt": "Documentar como um produto é testado, publicado e versionado também ajuda a construir confiança com quem o integra."
+  },
+  "Stellar Go CLI — repositorio oficial": {
+    "en": "Stellar Go CLI — official repository",
+    "pt": "Stellar Go CLI — repositório oficial"
+  },
+  "Stellar C++ SDK — presentación en EduNode": {
+    "en": "Stellar C++ SDK — introduction on EduNode",
+    "pt": "Stellar C++ SDK — apresentação na EduNode"
+  },
+  "ISO 20022 — preguntas frecuentes del estándar": {
+    "en": "ISO 20022 — frequently asked questions",
+    "pt": "ISO 20022 — perguntas frequentes sobre o padrão"
+  },
+  "DORA — texto del reglamento europeo": {
+    "en": "DORA — text of the EU regulation",
+    "pt": "DORA — texto do regulamento europeu"
+  },
+  "ISO/TC 307 — comité de blockchain": {
+    "en": "ISO/TC 307 — blockchain committee",
+    "pt": "ISO/TC 307 — comitê de blockchain"
+  },
+  "SEPs — propuestas del ecosistema Stellar": {
+    "en": "SEPs — Stellar Ecosystem Proposals",
+    "pt": "SEPs — propostas do ecossistema Stellar"
+  },
+  "Kuyfi — repositorio del proyecto": {
+    "en": "Kuyfi — project repository",
+    "pt": "Kuyfi — repositório do projeto"
+  },
+  "Pocket — plataforma de contratación para growth": {
+    "en": "Pocket — hiring platform for growth work",
+    "pt": "Pocket — plataforma de contratação para growth"
+  },
+  "Trustless Work — cómo funciona el escrow": {
+    "en": "Trustless Work — how escrow works",
+    "pt": "Trustless Work — como funciona o escrow"
+  },
+  "Build Your Bridge — hackathon de Tellus y Rise In": {
+    "en": "Build Your Bridge — hackathon by Tellus and Rise In",
+    "pt": "Build Your Bridge — hackathon da Tellus e da Rise In"
+  },
+  "Olvis Gil Ríos — perfil en OG Technologies EU": {
+    "en": "Olvis Gil Ríos — profile at OG Technologies EU",
+    "pt": "Olvis Gil Ríos — perfil na OG Technologies EU"
+  },
+  "Eli y Alberto abren con un problema de producto: cómo conseguir los primeros usuarios después de lanzar. Alberto cuenta que publicó en Pocket un encargo real para un video sobre Trustless Work y que el equipo empezó a recibir postulaciones. El ejemplo da pie a hablar de distribución, contacto con posibles clientes y el uso de un CRM para hacer seguimiento.": {
+    "en": "Eli and Alberto open with a product question: how do you find your first users after launch? Alberto posted a paid assignment on Pocket for a video about Trustless Work and started getting applications. The example leads into distribution, reaching out to potential customers and using a CRM to follow up.",
+    "pt": "Eli e Alberto começam com uma questão de produto: como conseguir os primeiros usuários depois do lançamento? Alberto conta que publicou na Pocket um trabalho real para um vídeo sobre a Trustless Work e começaram a chegar candidaturas. O exemplo abre a conversa sobre distribuição, contato com possíveis clientes e uso de um CRM para acompanhar as conversas."
+  },
+  "Olvis cuenta cómo pasó de estudiar economía en Colombia a trabajar en tecnología desde Viena. Conoció Stellar en 2019 al explorar pagos entre personas para un proyecto de turismo. Su experiencia conecta el desarrollo con preguntas de negocio: qué problema vale la pena resolver y qué hace falta para que una empresa pueda incorporar una herramienta.": {
+    "en": "Olvis tells us how he went from studying economics in Colombia to working in technology from Vienna. He discovered Stellar in 2019 while exploring peer-to-peer payments for a travel project. His experience connects development with business questions: what problem is worth solving and what does a company need to adopt a tool?",
+    "pt": "Olvis conta como passou de estudar economia na Colômbia a trabalhar com tecnologia em Viena. Conheceu a Stellar em 2019, ao explorar pagamentos entre pessoas para um projeto de turismo. A experiência dele liga o desenvolvimento a questões de negócio: qual problema vale a pena resolver e o que uma empresa precisa para adotar uma ferramenta?"
+  },
+  "La charla entra en Stellar Go CLI, la herramienta de línea de comandos de código abierto que Olvis desarrolló, y en su SDK para C++. Eli y Olvis conversan sobre Go como opción para integrar Stellar y sobre el valor de contar con herramientas que se adapten a los lenguajes que ya conoce un equipo.": {
+    "en": "The conversation turns to Stellar Go CLI, the open-source command-line tool Olvis developed, and to his C++ SDK. Eli and Olvis discuss Go as a way to integrate Stellar and why it helps to have tools in the languages a team already knows.",
+    "pt": "A conversa passa pelo Stellar Go CLI, a ferramenta de linha de comando de código aberto que Olvis desenvolveu, e pelo seu SDK para C++. Eli e Olvis falam de Go como opção para integrar a Stellar e do valor de ter ferramentas nas linguagens que uma equipe já conhece."
+  },
+  "También hablamos de qué cambia cuando un producto necesita intercambiar información con bancos y otros servicios financieros. Olvis explica ISO 20022 como un estándar de mensajería financiera y menciona DORA al hablar de seguridad y resiliencia operativa en Europa. Alberto lleva la charla a un caso concreto: cómo documentar, probar y versionar el software abiertamente. Olvis propone acercar las propuestas del ecosistema Stellar, conocidas como SEPs, a los estándares que ya usan otras industrias.": {
+    "en": "We also discuss what changes when a product needs to exchange information with banks and other financial services. Olvis explains ISO 20022 as a financial messaging standard and mentions DORA when discussing security and operational resilience in Europe. Alberto brings the conversation to a practical question: how do you document, test and version software in the open? Olvis suggests bringing Stellar’s ecosystem proposals, known as SEPs, closer to the standards other industries already use.",
+    "pt": "Falamos também do que muda quando um produto precisa trocar informações com bancos e outros serviços financeiros. Olvis explica o ISO 20022 como um padrão de mensageria financeira e menciona o DORA ao falar de segurança e resiliência operacional na Europa. Alberto traz a conversa para um caso concreto: como documentar, testar e versionar o software de forma aberta? Olvis propõe aproximar as propostas do ecossistema Stellar, conhecidas como SEPs, dos padrões que outros setores já usam."
+  },
+  "Hacia el cierre, Alberto imagina una página que muestre la última versión de los contratos de Trustless Work y el resultado de las comprobaciones de Kuyfi. Eli pone el foco en cómo preparar un producto para crecer. La conversación vuelve al equilibrio entre probar si alguien lo quiere usar y dedicar tiempo a la documentación, las auditorías y los procesos que van a hacer falta cuando llegue más gente.": {
+    "en": "Toward the end, Alberto imagines a page showing the latest version of the Trustless Work contracts and the results of Kuyfi’s checks. Eli focuses on how to prepare a product to grow. The discussion returns to the balance between testing whether people want to use it and making time for the documentation, audits and processes needed as more people arrive.",
+    "pt": "Perto do fim, Alberto imagina uma página que mostre a versão mais recente dos contratos da Trustless Work e o resultado das verificações do Kuyfi. Eli põe o foco em como preparar um produto para crescer. A conversa volta ao equilíbrio entre testar se alguém quer usá-lo e dedicar tempo à documentação, às auditorias e aos processos que serão necessários quando mais pessoas chegarem."
+  },
+  "En los anuncios del cierre se mencionaron dos hackathons de diciembre: Build Your Bridge y Pura Vida Hackathon en Costa Rica.": {
+    "en": "The closing announcements included two December hackathons: Build Your Bridge and Costa Rica’s Pura Vida Hackathon.",
+    "pt": "Os avisos finais incluíram duas hackathons de dezembro: Build Your Bridge e Pura Vida Hackathon na Costa Rica."
+  },
+  "(@OlvisGil). Economista y desarrollador colombiano radicado en Viena. Fundó OG Technologies EU y trabaja en herramientas de código abierto, pagos y estándares para integrar blockchain con servicios financieros.": {
+    "en": "(@OlvisGil). Colombian economist and developer based in Vienna. He founded OG Technologies EU and works on open-source tools, payments and standards for integrating blockchain with financial services.",
+    "pt": "(@OlvisGil). Economista e desenvolvedor colombiano radicado em Viena. Fundou a OG Technologies EU e trabalha com ferramentas de código aberto, pagamentos e padrões para integrar blockchain a serviços financeiros."
+  },
   "Nosotros y cómo llegamos a Web3": {
     "en": "Us, and how we got into Web3",
     "pt": "Nós e como chegamos na Web3"
