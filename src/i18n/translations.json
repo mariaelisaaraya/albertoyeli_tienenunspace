@@ -1003,6 +1003,94 @@
     "en": "Education",
     "pt": "Educação"
   },
+  "Diseño, comunidad y producto en Web3": {
+    "en": "Design, community and product in Web3",
+    "pt": "Design, comunidade e produto em Web3"
+  },
+  "Del diseño de HackMeridian en Lisboa al cruce de arte y tecnología en Mendoza y las billeteras integradas de Cavos. Con Paola, Daniela Henao, Adriana Villafraz y Adrián Vargas Rodríguez.": {
+    "en": "From designing HackMeridian in Lisbon to bringing art and technology together in Mendoza and building embedded wallets at Cavos. With Paola, Daniela Henao, Adriana Villafraz and Adrián Vargas Rodríguez.",
+    "pt": "Do design da HackMeridian em Lisboa ao encontro entre arte e tecnologia em Mendoza e às carteiras integradas da Cavos. Com Paola, Daniela Henao, Adriana Villafraz e Adrián Vargas Rodríguez."
+  },
+  "Diseño": {
+    "en": "Design",
+    "pt": "Design"
+  },
+  "Diseñar una hackathon también implica pensar dónde se reúne un equipo, cómo encuentra mentoría y cuándo puede descansar.": {
+    "en": "Designing a hackathon also means thinking about where teams meet, how they find mentors and when they can rest.",
+    "pt": "Planejar uma hackathon também envolve pensar onde as equipes se reúnem, como encontram mentoria e quando podem descansar."
+  },
+  "Una sesión con mentores rinde más si el equipo llega con un problema concreto y sabe a quién quiere conocer.": {
+    "en": "Teams get more out of mentoring when they bring a specific problem and know who they want to meet.",
+    "pt": "Uma sessão de mentoria rende mais quando a equipe chega com um problema concreto e sabe quem quer conhecer."
+  },
+  "Arte, memoria y territorio fueron los tres ejes de la hackathon de FLAT en Mendoza.": {
+    "en": "Art, memory and place were the three themes of the FLAT hackathon in Mendoza.",
+    "pt": "Arte, memória e território foram os três eixos da hackathon do FLAT em Mendoza."
+  },
+  "Una billetera integrada permite empezar a usar una aplicación sin conectar primero una billetera externa.": {
+    "en": "An embedded wallet lets people get started with an app without first connecting an external wallet.",
+    "pt": "Uma carteira integrada permite começar a usar um aplicativo sem conectar antes uma carteira externa."
+  },
+  "HackMeridian 2026 — Lisboa": {
+    "en": "HackMeridian 2026 — Lisbon",
+    "pt": "HackMeridian 2026 — Lisboa"
+  },
+  "Guava Global — estudio de diseño y eventos": {
+    "en": "Guava Global — design and events studio",
+    "pt": "Guava Global — estúdio de design e eventos"
+  },
+  "StarMaker LATAM — comunidad y actividades": {
+    "en": "StarMaker LATAM — community and activities",
+    "pt": "StarMaker LATAM — comunidade e atividades"
+  },
+  "FLAT 2026 — Festival Latinoamericano de Arte y Tecnología": {
+    "en": "FLAT 2026 — Latin American Festival of Art and Technology",
+    "pt": "FLAT 2026 — Festival Latino-Americano de Arte e Tecnologia"
+  },
+  "Hackathon de BAF y Stellar en FLAT — ficha del evento": {
+    "en": "BAF and Stellar hackathon at FLAT — event details",
+    "pt": "Hackathon da BAF e da Stellar no FLAT — detalhes do evento"
+  },
+  "Stellar Apex — plataforma de proyectos de la hackathon": {
+    "en": "Stellar Apex — hackathon project platform",
+    "pt": "Stellar Apex — plataforma de projetos da hackathon"
+  },
+  "Cavos — billeteras integradas": {
+    "en": "Cavos — embedded wallets",
+    "pt": "Cavos — carteiras integradas"
+  },
+  "Eli y Alberto abren la charla contando qué pasa entre una hackathon y un producto: formularios que no prosperan, meses de trabajo que no siempre se ven y la necesidad de hablar con quienes podrían usar lo que estás construyendo. Alberto cuenta cómo arrancó LiftOff, el programa de mentorías de TechRebel.": {
+    "en": "Eli and Alberto open by talking about what happens between a hackathon and a product: unsuccessful applications, months of work few people see and the need to talk to potential users. Alberto explains how LiftOff, TechRebel’s mentoring program, got started.",
+    "pt": "Eli e Alberto abrem a conversa contando o que acontece entre uma hackathon e um produto: inscrições que não avançam, meses de trabalho que nem sempre aparecem e a necessidade de conversar com quem poderia usar o que você está criando. Alberto conta como começou o LiftOff, o programa de mentoria da TechRebel."
+  },
+  "Paola cuenta cómo pasó de la arquitectura y el urbanismo al diseño en Web3, y cómo trabajó con Guava en la identidad visual de HackMeridian en Lisboa. La conversación recorre decisiones concretas de la experiencia: mesas para consultar a mentores, espacios de trabajo de pie y lugares para descansar. Paola también presenta el proyecto que llevó como participante, una aplicación de planificación que toma en cuenta el ciclo menstrual.": {
+    "en": "Paola describes her move from architecture and urban planning to Web3 design and how she worked with Guava on HackMeridian’s visual identity in Lisbon. The conversation covers practical choices such as tables for meeting mentors, standing workspaces and places to rest. Paola also presents the project she built as a participant, a planning app that takes the menstrual cycle into account.",
+    "pt": "Paola conta como passou da arquitetura e do urbanismo para o design em Web3 e como trabalhou com a Guava na identidade visual da HackMeridian em Lisboa. A conversa passa por decisões concretas, como mesas para consultar mentores, espaços para trabalhar em pé e lugares para descansar. Paola também apresenta o projeto que levou como participante, um aplicativo de planejamento que leva em conta o ciclo menstrual."
+  },
+  "Daniela comparte cómo BAF acompañó a equipos de Latinoamérica antes de HackMeridian. En sesiones individuales, cada equipo identificó qué le trababa el avance y con qué personas o recursos podía conectar en Lisboa. Adriana lleva ese trabajo a otro contexto con la hackathon de FLAT en Mendoza, que reunió a perfiles de arte, diseño y desarrollo para explorar proyectos sobre Stellar en torno al arte, la memoria y el territorio.": {
+    "en": "Daniela shares how BAF supported Latin American teams before HackMeridian. In individual sessions, each team identified what was holding it back and which people or resources it could connect with in Lisbon. Adriana takes us to the FLAT hackathon in Mendoza, where artists, designers and developers explored projects on Stellar around art, memory and place.",
+    "pt": "Daniela conta como a BAF apoiou equipes da América Latina antes da HackMeridian. Em sessões individuais, cada equipe identificou o que travava seu avanço e com quais pessoas ou recursos poderia se conectar em Lisboa. Adriana leva esse trabalho a outro contexto com a hackathon do FLAT em Mendoza, que reuniu pessoas de arte, design e desenvolvimento para explorar projetos na Stellar sobre arte, memória e território."
+  },
+  "Adrián presenta Cavos y cuenta qué cambió al llevar a Stellar la infraestructura de billeteras que su equipo desarrolló en Starknet. El ejemplo es el inicio de sesión: la aplicación puede crear una billetera integrada, de modo que la persona pueda empezar a usar el producto sin conectar primero una billetera externa. También hablan de quién puede firmar o recuperar una cuenta, qué partes del sistema habría que auditar y cómo evitar que dependa de un único proveedor.": {
+    "en": "Adrián introduces Cavos and explains what changed when his team brought the wallet infrastructure it built on Starknet to Stellar. Sign-in is his example: the app can create an embedded wallet so people can get started without connecting an external one first. They also discuss who can sign or recover an account, what parts of the system need auditing and how to avoid depending on a single provider.",
+    "pt": "Adrián apresenta a Cavos e conta o que mudou ao levar para a Stellar a infraestrutura de carteiras que sua equipe desenvolveu na Starknet. O exemplo é o login: o aplicativo pode criar uma carteira integrada para que a pessoa comece a usar o produto sem antes conectar uma carteira externa. Eles também conversam sobre quem pode assinar ou recuperar uma conta, quais partes do sistema precisam de auditoria e como evitar a dependência de um único fornecedor."
+  },
+  ". Arquitecta, urbanista y diseñadora UX/UI. Colaboró con Guava en la identidad visual de HackMeridian 2026 y también participó con su propio proyecto.": {
+    "en": ". Architect, urban planner and UX/UI designer. She worked with Guava on HackMeridian 2026’s visual identity and took part with a project of her own.",
+    "pt": ". Arquiteta, urbanista e designer de UX/UI. Colaborou com a Guava na identidade visual da HackMeridian 2026 e também participou com um projeto próprio."
+  },
+  ". Parte de Blockchain Acceleration Foundation (BAF) y StarMaker LATAM. Compartió cómo prepararon y acompañaron a equipos de la región en su viaje a Lisboa.": {
+    "en": ". Part of Blockchain Acceleration Foundation (BAF) and StarMaker LATAM. She shared how they prepared and supported teams from the region on their trip to Lisbon.",
+    "pt": ". Integra a Blockchain Acceleration Foundation (BAF) e o StarMaker LATAM. Contou como prepararam e acompanharam equipes da região na viagem a Lisboa."
+  },
+  ". Parte de BAF. Presentó la hackathon de arte y tecnología de FLAT en Mendoza y explicó cómo podían sumarse perfiles con distintas experiencias.": {
+    "en": ". Part of BAF. She introduced FLAT’s art and technology hackathon in Mendoza and explained how people from different backgrounds could join.",
+    "pt": ". Integra a BAF. Apresentou a hackathon de arte e tecnologia do FLAT em Mendoza e explicou como pessoas com experiências diversas podiam participar."
+  },
+  ". Desarrollador costarricense de Cavos y participante de LiftOff. Compartió lo que aprendió el equipo al llevar su infraestructura de billeteras a Stellar.": {
+    "en": ". Costa Rican developer at Cavos and LiftOff participant. He shared what the team learned while bringing its wallet infrastructure to Stellar.",
+    "pt": ". Desenvolvedor costarriquenho da Cavos e participante do LiftOff. Compartilhou o que a equipe aprendeu ao levar sua infraestrutura de carteiras para a Stellar."
+  },
   "Nosotros y cómo llegamos a Web3": {
     "en": "Us, and how we got into Web3",
     "pt": "Nós e como chegamos na Web3"
