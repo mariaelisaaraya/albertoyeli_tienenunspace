@@ -55,4 +55,8 @@ export const confirmedSpaces: ConfirmedSpace[] = [{
   date: "2026-11-20",
   title: "AlbertoYEli — Episodio 008: Comunidad y educación con Tellus Cooperative",
   description: "Episodio 008: comunidad y educación en Stellar con Andrés Peña Mellado y Alex Hernández, de Tellus Cooperative.",
+}, {
+  date: "2026-12-11",
+  title: "AlbertoYEli — Episodio 011",
+  description: "Episodio 011 con invitados sorpresa.",
 }];

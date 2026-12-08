@@ -5,6 +5,7 @@ interface Props {
   /** Instante ISO (UTC) del próximo Space. */
   instantISO: string;
   durationMs: number;
+  description?: string;
   spaceUrl?: string;
   displayTimezones: readonly { label: string; timeZone: string }[];
   googleCalendarUrl: string;
@@ -69,6 +70,7 @@ function EqBars({ n = 9 }: { n?: number }) {
 export default function NextSpace({
   instantISO,
   durationMs,
+  description,
   spaceUrl,
   displayTimezones,
   googleCalendarUrl,
@@ -118,6 +120,7 @@ export default function NextSpace({
       <p className="relative mt-3 font-display text-2xl capitalize leading-tight sm:text-3xl">
         {formatWeekdayDate(target, referenceTz)}
       </p>
+      {description && <p className="relative mt-2 font-medium text-paper">{description}</p>}
 
       <ul className="relative mt-4 flex flex-wrap gap-x-6 gap-y-1 font-label text-paper/80">
         {displayTimezones.map((tz) => (

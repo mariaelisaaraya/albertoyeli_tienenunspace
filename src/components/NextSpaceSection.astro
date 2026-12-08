@@ -12,11 +12,8 @@ const googleCalendarUrl = buildGoogleCalendarUrl(next);
   client:load
   instantISO={next.instant.toISOString()}
   durationMs={DEFAULT_DURATION_MS}
+  description={next.confirmed?.description}
   spaceUrl={next.confirmed?.spaceUrl}
   displayTimezones={DISPLAY_TIMEZONES}
   googleCalendarUrl={googleCalendarUrl}
 />
-
-{next.confirmed?.description && (
-  <p class="mt-4 text-center font-medium text-ink-soft">{next.confirmed.description}</p>
-)}
