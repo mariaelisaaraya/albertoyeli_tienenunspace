@@ -1199,6 +1199,98 @@
     "en": "Episode 011 with surprise guests.",
     "pt": "Episódio 011 com convidados surpresa."
   },
+  "Eli y Alberto 11:11": {
+    "en": "Eli and Alberto 11:11",
+    "pt": "Eli e Alberto 11:11"
+  },
+  "Eli cuenta cómo probó un agente de IA para conseguir clientes y Alberto comparte lo que aprendió en las mentorías de Trustless Work. Se suma Nicolás Fernández para hablar de cómo Superteam Argentina acompaña a quienes construyen en Solana.": {
+    "en": "Eli shares how she tested an AI agent to find customers, and Alberto talks about what he learned from Trustless Work’s mentoring sessions. Nicolás Fernández joins to explain how Superteam Argentina helps people build on Solana.",
+    "pt": "Eli conta como testou um agente de IA para encontrar clientes e Alberto compartilha o que aprendeu nas mentorias da Trustless Work. Nicolás Fernández participa para falar de como a Superteam Argentina apoia quem desenvolve na Solana."
+  },
+  "Ventas": {
+    "en": "Sales",
+    "pt": "Vendas"
+  },
+  "Eli probó delegar la búsqueda y el primer contacto a un agente y reservar para ella las conversaciones que podían terminar en un acuerdo.": {
+    "en": "Eli tried delegating prospecting and initial outreach to an agent, then taking over the conversations that could lead to a deal.",
+    "pt": "Eli testou delegar a prospecção e o primeiro contato a um agente e assumir as conversas que poderiam levar a um acordo."
+  },
+  "El reto de Trustless Work es encontrar empresas que ya mueven pagos y tienen un motivo concreto para cambiar cómo los gestionan.": {
+    "en": "Trustless Work’s challenge is to find businesses that already process payments and have a concrete reason to change how they manage them.",
+    "pt": "O desafio da Trustless Work é encontrar empresas que já movimentam pagamentos e têm um motivo concreto para mudar como os administram."
+  },
+  "Superteam Argentina conecta a equipos que quieren construir en Solana con mentorías, recursos técnicos y contactos del ecosistema.": {
+    "en": "Superteam Argentina gives teams building on Solana access to mentorship, technical resources and contacts across the ecosystem.",
+    "pt": "A Superteam Argentina dá a equipes que querem desenvolver na Solana acesso a mentorias, recursos técnicos e contatos no ecossistema."
+  },
+  "Con Licitar, Nico busca que una empresa pueda encontrar las licitaciones que le sirven sin revisar portales uno por uno.": {
+    "en": "With Licitar, Nico wants businesses to find relevant tenders without checking portals one by one.",
+    "pt": "Com a Licitar, Nico quer que uma empresa encontre as licitações que interessam sem precisar consultar portal por portal."
+  },
+  "Escrow.com — compraventa de dominios": {
+    "en": "Escrow.com — buying and selling domains",
+    "pt": "Escrow.com — compra e venda de domínios"
+  },
+  "Trustless Work — primeros pasos en Arc": {
+    "en": "Trustless Work — first steps on Arc",
+    "pt": "Trustless Work — primeiros passos na Arc"
+  },
+  "Certenza — el proyecto de cumplimiento de Ariana Onega": {
+    "en": "Certenza — Ariana Onega’s compliance project",
+    "pt": "Certenza — o projeto de compliance de Ariana Onega"
+  },
+  "Superteam Argentina — comunidad y programas": {
+    "en": "Superteam Argentina — community and programs",
+    "pt": "Superteam Argentina — comunidade e programas"
+  },
+  "Crypto World's Fair — hackathon de Colosseum": {
+    "en": "Crypto World's Fair — Colosseum hackathon",
+    "pt": "Crypto World's Fair — hackathon da Colosseum"
+  },
+  "Licitar — buscador de licitaciones": {
+    "en": "Licitar — search for tenders",
+    "pt": "Licitar — busca de licitações"
+  },
+  "BioVault — proyecto de datos de salud": {
+    "en": "BioVault — health data project",
+    "pt": "BioVault — projeto de dados de saúde"
+  },
+  "Eli abrió la charla con lo que pasó cuando probó un agente de IA para buscar clientes. Le dio un perfil concreto y cuenta que en cinco días identificó 489 contactos y consiguió 11 ventas. El experimento dio pie a hablar de qué partes de una venta se pueden automatizar y cuándo vale la pena sentarse a conversar con la persona del otro lado.": {
+    "en": "Eli opened with what happened when she tested an AI agent to find customers. She gave it a specific customer profile and says it identified 489 contacts and brought in 11 sales in five days. That led to a conversation about which parts of sales you can automate and when it’s worth talking directly with the person on the other end.",
+    "pt": "Eli abriu a conversa contando o que aconteceu quando testou um agente de IA para buscar clientes. Definiu um perfil específico e conta que, em cinco dias, identificou 489 contatos e conseguiu 11 vendas. O experimento abriu a discussão sobre quais etapas de uma venda podem ser automatizadas e quando vale a pena conversar diretamente com a pessoa do outro lado."
+  },
+  "Después de una ronda de mentorías de un programa canadiense, Alberto volvió con una pregunta para Trustless Work: ¿qué negocios ya tienen transacciones y una razón para incorporar pagos en garantía programables? Usó la compraventa de dominios como ejemplo de una industria donde el escrow ya forma parte del día a día. Eli propuso mirar también cuántas veces vuelven a usar la herramienta quienes ya la integraron.": {
+    "en": "After a round of mentoring sessions in a Canadian program, Alberto came back with a question for Trustless Work: which businesses already process transactions and have a reason to adopt programmable escrow? He pointed to domain sales as an industry where escrow is already routine. Eli also suggested looking at how often businesses that have integrated the tool come back to use it.",
+    "pt": "Depois de uma rodada de mentorias de um programa canadense, Alberto voltou com uma pergunta para a Trustless Work: quais negócios já movimentam transações e têm um motivo para adotar pagamentos programáveis em garantia? Ele deu a compra e venda de domínios como exemplo de um setor em que o escrow já faz parte do dia a dia. Eli também sugeriu observar com que frequência as empresas que já integraram a ferramenta voltam a usá-la."
+  },
+  "La charla pasó del código a los números de una empresa. Eli recordó una conversación con Ariana Onega, cofundadora de Empretienda y de Certenza, sobre volver a emprender después de vender la primera compañía. El consejo que se llevó fue hablar con quienes van a usar el producto y entender qué les preocupa.": {
+    "en": "The conversation moved from writing code to running a business. Eli recalled talking with Ariana Onega, co-founder of Empretienda and Certenza, about starting over after selling her first company. She came away with a piece of advice: talk to the people who will use the product and find out what concerns them.",
+    "pt": "A conversa passou do código para os números de uma empresa. Eli relembrou uma conversa com Ariana Onega, cofundadora da Empretienda e da Certenza, sobre voltar a empreender depois de vender a primeira empresa. O conselho que ela levou foi conversar com quem vai usar o produto e entender o que preocupa essas pessoas."
+  },
+  "Retomamos la charla del episodio anterior sobre estándares. Alberto contó por qué quiere empezar a incorporar prácticas de seguridad y calidad mientras Trustless Work todavía es un equipo chico. Eli relacionó ese desafío con lo que aprendió sobre cumplimiento y asesoramiento legal en proyectos que quieren crecer y trabajar con empresas más grandes.": {
+    "en": "We picked up the previous episode’s discussion about standards. Alberto explained why he wants to adopt security and quality practices while Trustless Work is still a small team. Eli connected that challenge with what she learned about compliance and legal advice for projects that want to grow and work with larger companies.",
+    "pt": "Retomamos a conversa do episódio anterior sobre padrões. Alberto explicou por que quer começar a adotar práticas de segurança e qualidade enquanto a Trustless Work ainda é uma equipe pequena. Eli relacionou esse desafio com o que aprendeu sobre compliance e assessoria jurídica para projetos que querem crescer e trabalhar com empresas maiores."
+  },
+  "Alberto también explicó qué estaban probando en Arc y por qué ese despliegue se orientó a agentes, con una interfaz de línea de comandos (CLI) y herramientas pensadas para que puedan operar sobre el escrow.": {
+    "en": "Alberto also explained what the team was testing on Arc and why that deployment focused on agents, with a command-line interface (CLI) and tools built to let them interact with escrow.",
+    "pt": "Alberto também explicou o que a equipe estava testando na Arc e por que essa implantação foi voltada a agentes, com uma interface de linha de comando (CLI) e ferramentas pensadas para que possam operar o escrow."
+  },
+  "Nico Fernández se sumó para contar cómo Superteam Argentina acompaña a fundadores. Además de mentorías y recursos técnicos, el programa los conecta con equipos del ecosistema Solana para que puedan hacer llegar su producto a más gente. Nico habló de acercar a empresas que ya tienen un producto fuera de cripto y de explorar qué les puede aportar el financiamiento onchain. Citó la Crypto World's Fair de Colosseum como ejemplo de colaboración entre distintas redes.": {
+    "en": "Nico Fernández joined to explain how Superteam Argentina supports founders. Along with mentorship and technical resources, the program connects them with teams in the Solana ecosystem to help their products reach more people. Nico talked about reaching businesses that already have a product outside crypto and exploring what onchain fundraising could offer them. He pointed to Colosseum’s Crypto World's Fair as an example of collaboration across networks.",
+    "pt": "Nico Fernández entrou na conversa para contar como a Superteam Argentina apoia fundadores. Além de mentorias e recursos técnicos, o programa aproxima essas pessoas de equipes do ecossistema Solana para que seus produtos cheguem a mais gente. Nico falou sobre atrair empresas que já têm um produto fora do mundo cripto e explorar o que a captação onchain pode oferecer a elas. Citou a Crypto World's Fair da Colosseum como exemplo de colaboração entre redes."
+  },
+  "Nico contó cómo surgió Licitar, que reúne convocatorias de distintos portales y muestra las que coinciden con el perfil de cada empresa. También habló de BioVault, su proyecto de investigación sobre datos de salud, y de por qué le importa la criptografía poscuántica cuando piensa en información que hay que proteger durante décadas.": {
+    "en": "Nico shared how Licitar started. It brings together calls for bids from different portals and shows each company the ones that match its profile. He also discussed BioVault, his health data research project, and why post-quantum cryptography matters to him when he thinks about information that needs to stay protected for decades.",
+    "pt": "Nico contou como surgiu a Licitar, que reúne editais de vários portais e mostra os que combinam com o perfil de cada empresa. Também falou da BioVault, seu projeto de pesquisa sobre dados de saúde, e de por que a criptografia pós-quântica importa quando ele pensa em informações que precisam ser protegidas por décadas."
+  },
+  "Hacia el cierre volvimos a las hackathons. La conversación giró alrededor de lo que pasa cuando termina la competencia: qué incentivos llevan a un equipo a seguir trabajando y qué señales muestran que una integración puede servirle a alguien más allá del premio. Alberto volvió al tema de las ventas desde el otro lado: publicar lo que estás construyendo también ayuda a que los clientes te encuentren.": {
+    "en": "Toward the end, we returned to hackathons and what happens after the competition: what incentives keep a team building, and what signals show that an integration could help someone beyond winning a prize? Alberto came back to sales from the other side: sharing what you’re building also helps customers find you.",
+    "pt": "Perto do fim, voltamos às hackathons. A conversa girou em torno do que acontece quando a competição termina: quais incentivos levam uma equipe a continuar trabalhando e quais sinais indicam que uma integração pode ajudar alguém além da premiação. Alberto voltou ao tema das vendas por outro ângulo: publicar o que você está construindo também ajuda os clientes a encontrar você."
+  },
+  "(@f0x1777). Lidera Superteam Argentina, una comunidad que conecta a equipos locales con oportunidades para construir y crecer en Solana.": {
+    "en": "(@f0x1777). He leads Superteam Argentina, a community connecting local teams with opportunities to build and grow on Solana.",
+    "pt": "(@f0x1777). Lidera a Superteam Argentina, comunidade que conecta equipes locais a oportunidades para desenvolver e crescer na Solana."
+  },
   "Nosotros y cómo llegamos a Web3": {
     "en": "Us, and how we got into Web3",
     "pt": "Nós e como chegamos na Web3"
